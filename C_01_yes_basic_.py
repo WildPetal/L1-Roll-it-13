@@ -1,0 +1,22 @@
+
+# functions go here
+
+def yes_no(question):
+    while True:
+
+        response = input(question).lower()
+                                                            
+        #check if user says yes / no / y / n
+        if want_instructions == "yes" or want_instructions == "y":
+            print("you said yes")
+        elif want_instructions == "no" or want_instructions == "n":
+            print("you said no")
+        else:
+            print("please enter yes / no")
+            continue
+
+#main routine
+
+want_instructions = yes_no("Do you want to see the instructions?").lower()
+
+print("we done")
